@@ -1,0 +1,32 @@
+1. Features
+- Register departments and classrooms.
+- Register faculty members.
+- Add subjects and assign them to departments.
+- Create and manage class divisions.
+- Schedule lectures and practical sessions.
+- Prevent faculty timetable conflicts.
+- Prevent classroom booking conflicts.
+- Prevent division timetable conflicts.
+- View daily and weekly timetables.
+- Search faculty schedules.
+- Export timetables to CSV.
+
+2. Folder structure
+College_Timetable_Management/
+│
+├── data/
+│   ├── departments.json
+│   ├── classrooms.json
+│   ├── faculty.json
+│   ├── subjects.json
+│   └── timetable.json
+│
+├── exports/
+│   └── .gitkeep
+│
+├── storage.py
+├── timetable_manager.py
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
